@@ -1,0 +1,4 @@
+Welcome to the WeatherStation wiki!
+
+Project page
+http://bitluni.net/solar-powered-weather-station/
